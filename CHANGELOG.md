@@ -1,5 +1,3 @@
-## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
-
 ## v1.4.0 - [December 18, 2026](https://github.com/lando/redis/releases/tag/v1.4.0)
 
 * Added Redis `8.12`, `8.10`, `8.8`, and `6.2` to supported versions
