@@ -25,9 +25,10 @@ services:
 *   [8.0](https://hub.docker.com/_/redis)
 *   **[7.4](https://hub.docker.com/_/redis)** **(default)**
 *   [7.2](https://hub.docker.com/_/redis)
-*   [7](https://hub.docker.com/_/redis) *(legacy)*
+*   [7](https://hub.docker.com/_/redis)
 *   [7.0](https://hub.docker.com/_/redis) *(legacy)*
-*   [6](https://hub.docker.com/_/redis) *(legacy)*
+*   [6](https://hub.docker.com/_/redis)
+*   [6.2](https://hub.docker.com/_/redis)
 *   [6.0](https://hub.docker.com/_/redis) *(legacy)*
 *   [5](https://hub.docker.com/_/redis) *(legacy)*
 *   [5.0](https://hub.docker.com/_/redis) *(legacy)*

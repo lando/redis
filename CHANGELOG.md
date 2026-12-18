@@ -1,5 +1,8 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+* Added Redis `6.2` to supported versions
+* Stopped treating `6` and `7` as legacy (`redis:6` tracks 6.2 LTS, `redis:7` tracks 7.4)
+
 ## v1.3.0 - [March 24, 2026](https://github.com/lando/redis/releases/tag/v1.3.0)
 
 * Added support for Redis 8.x (`8`, `8.6`, `8.4`, `8.2`, `8.0`)
