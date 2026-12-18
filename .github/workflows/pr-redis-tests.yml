@@ -16,9 +16,13 @@ jobs:
           - examples/4.x
           - examples/5.x
           - examples/6.x
+          - examples/6.2.x
           - examples/7.x
           - examples/7.4.x
           - examples/8.x
+          - examples/8.8.x
+          - examples/8.10.x
+          - examples/8.12.x
           - examples/custom
         lando-version:
           - 3-edge

@@ -19,10 +19,13 @@ services:
 ## Supported versions
 
 *   [8](https://hub.docker.com/_/redis)
-*   [8.6](https://hub.docker.com/_/redis)
-*   [8.4](https://hub.docker.com/_/redis)
+*   [8.12](https://hub.docker.com/_/redis)
+*   [8.10](https://hub.docker.com/_/redis)
+*   [8.8](https://hub.docker.com/_/redis)
+*   [8.6](https://hub.docker.com/_/redis) *(legacy)*
+*   [8.4](https://hub.docker.com/_/redis) *(legacy)*
 *   [8.2](https://hub.docker.com/_/redis)
-*   [8.0](https://hub.docker.com/_/redis)
+*   [8.0](https://hub.docker.com/_/redis) *(legacy)*
 *   **[7.4](https://hub.docker.com/_/redis)** **(default)**
 *   [7.2](https://hub.docker.com/_/redis)
 *   [7](https://hub.docker.com/_/redis)
