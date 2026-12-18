@@ -10,6 +10,7 @@ jobs:
     env:
       TERM: xterm
     strategy:
+      fail-fast: false
       matrix:
         leia-test:
           - examples/4.x
