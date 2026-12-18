@@ -49,6 +49,9 @@ jobs:
       - name: Run Leia Tests
         uses: lando/run-leia-action@v2
         with:
+          # Production installs omit devDependencies; keep the fallback aligned with package-lock.json.
+          # run-leia-action@v2 installs Node 18 itself, so @lando/leia@latest (2.x, Node >=24) cannot run.
+          version: '1.0.0-beta.4'
           leia-test: "./${{ matrix.leia-test }}/README.md"
           cleanup-header: "Destroy tests"
           shell: bash
